@@ -1,0 +1,11 @@
+{
+  "name": "reelaura",
+  "version": 2,
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://social-publisher-mshor1216.zocomputer.io",
+      "permanent": false
+    }
+  ]
+}
